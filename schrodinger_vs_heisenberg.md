@@ -9,7 +9,7 @@ These quantum mechanical pictures have deep connections to classical wave theory
 ## 1. The Schrödinger Picture
 
 ### 1.1 Fundamental Framework
-
+ 
 In the Schrödinger picture (SP), the **state vectors evolve in time** while **operators remain constant** (unless they have explicit time dependence).
 
 **State evolution:**
